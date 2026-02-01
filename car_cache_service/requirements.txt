@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+httpx
+redis>=4.2.0
+python-dotenv
+requests
+python-jose[cryptography]

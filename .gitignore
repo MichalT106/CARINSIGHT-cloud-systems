@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+.env/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+# Secrets
+frontend/carinsighttest-firebase-adminsdk-fbsvc-bac52220a9.json
+

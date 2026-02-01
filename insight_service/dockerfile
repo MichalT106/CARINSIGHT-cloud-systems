@@ -1,0 +1,19 @@
+# Použi oficiálny Python image ako základ
+FROM python:3.12-slim
+
+# Nastavenie pracovného adresára v kontajneri
+WORKDIR /app
+
+# Kopírovanie requirements.txt do kontajnera
+COPY requirements.txt .
+
+# Inštalácia závislostí
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Kopírovanie celého projektu do kontajnera
+COPY . .
+
+EXPOSE 8001
+
+# Spustenie aplikácie pomocou Uvicorn
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8001"]

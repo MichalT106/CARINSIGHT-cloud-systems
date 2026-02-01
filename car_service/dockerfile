@@ -1,0 +1,20 @@
+# Používame oficiálny Python image (verzia 3.12)
+FROM python:3.12-slim
+
+# Nastavujeme pracovný adresár v kontajneri
+WORKDIR /app
+
+# Skopírujeme requirements.txt do kontajnera
+COPY requirements.txt .
+
+# Inštalujeme závislosti
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Skopírujeme všetky súbory projektu do kontajnera
+COPY . .
+
+# Exponujeme port 8000 (FastAPI aplikácia beží na tomto porte)
+EXPOSE 8004
+
+# Spúšťame aplikáciu pomocou Uvicorn
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8004"]

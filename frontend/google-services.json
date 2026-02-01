@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "601020480953",
+    "project_id": "carinsighttest",
+    "storage_bucket": "carinsighttest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601020480953:android:bc5751d753890510eb0a68",
+        "android_client_info": {
+          "package_name": "com.kamivel.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaaKcEw0OUWXn06i0XCVkV_t52NlyVVqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
